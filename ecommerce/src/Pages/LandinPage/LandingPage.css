@@ -1,0 +1,37 @@
+.landing-container{
+        background-image: linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.8), 
+      rgba(0, 0, 0, 0.7)
+    ),
+    url('https://i.pinimg.com/736x/36/53/d7/3653d7af12f42a515733bdfd6c31b830.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.landing-box {
+    height: 500px;
+    width: 700px;
+    margin: 20px;
+    border-radius: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.landing-box-logo{
+  filter: invert();
+}
+.landing-signin-btn{
+  border-radius: 100px;
+  width: 100px;
+}
+.landing-login-btn{
+  border-radius: 100px;
+  width: 100px;
+}
